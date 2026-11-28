@@ -54,9 +54,9 @@ ul {
 	border-bottom-right-radius: 200px;
 }
 
-li {
+ul.extra li {
 	margin-right: 50px;
-	background-color: #555555;
+	background-color: #606060;
 	border-top-right-radius: 5px;
 	border-bottom-right-radius: 100px;
 }
