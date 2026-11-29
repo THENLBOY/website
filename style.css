@@ -13,7 +13,7 @@ h1 {
 	font-size: 60px;
 	font-weight: 600;
 	padding: 30px;
-	background-color: #252525;
+	background-color: #202020;
 	border-top-right-radius: 5px;
 	border-top-left-radius: 5px;
 	border-bottom-right-radius: 100px;
@@ -24,7 +24,7 @@ h2 {
 	font-size: 45px;
 	font-weight: 600;
 	padding: 30px;
-	background-color: #252525;
+	background-color: #303030;
 	border-top-right-radius: 5px;
 	border-top-left-radius: 5px;
 	border-bottom-right-radius: 100px;
@@ -56,9 +56,15 @@ ul {
 
 ul.extra li {
 	margin-right: 50px;
-	background-color: #606060;
+	color: black;
+	background-color: #100100100;
 	border-top-right-radius: 5px;
 	border-bottom-right-radius: 100px;
+}
+
+iframe {
+	width: 80%;
+	height: 400px;
 }
 
 a:link {color: black;}
