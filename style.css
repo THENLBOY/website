@@ -70,6 +70,13 @@ iframe {
 	border-bottom-right-radius: 50px;
 }
 
+div.infobox {
+	width: 25%;
+	border: 3px #505050;
+	padding: 10px;
+	float: right;
+}
+
 a:link {color: black;}
 a:visited {color: blue;}
 a:hover {color: black;}
