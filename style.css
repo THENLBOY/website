@@ -66,15 +66,17 @@ iframe {
 	height: 400px;
 	background-color: #505050;
 	padding: 20px;
-	border-top-right-raduis: 10px;
+	border-top-right-radius: 10px;
 	border-bottom-right-radius: 50px;
 }
 
-div.infobox {
-	width: 25%;
-	border: 3px #505050;
-	padding: 10px;
-	float: right;
+img {
+	background-color: #505050;
+	padding: 20px;
+	border-top-left-radius: 10px;
+	border-top-right-radius: 10px;
+	border-bottom-right-radius: 50px;
+	border-bottom-left-radius: 50px;
 }
 
 a:link {color: black;}
